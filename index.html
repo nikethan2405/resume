@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <h1 class="logo">MyPortfolio</h1>
+        <nav>
+            <a href="#" onclick="showSection('home')">Home</a>
+            <a href="#" onclick="showSection('about')">About</a>
+            <a href="#" onclick="showSection('skills')">Skills</a>
+            <a href="#" onclick="showSection('projects')">Projects</a>
+            <a href="#" onclick="showSection('contact')">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="section hero">
+        <img src="hit.jpg" alt="Profile Picture" class="profile-pic">
+
+        <h2>Hi, I'm <span>Nikethan</span></h2>
+        <h3>Frontend Web Developer</h3>
+
+        <p>
+            I am a Web Developer who specializes in building clean, responsive, and user-friendly websites using modern web technologies. I focus on creating well-structured layouts, intuitive user interfaces, and visually appealing designs that work smoothly across
+            all devices. I enjoy turning ideas into functional websites and pay close attention to performance, accessibility, and usability. I continuously improve my skills by building real-world projects and exploring modern frontend practices.
+        </p>
+    </section>
+
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <h2>About Me</h2>
+        <p>
+            I am a passionate web developer focused on building responsive, accessible, and visually engaging websites that deliver a smooth user experience across all devices. I enjoy crafting clean layouts, writing well-structured code, and turning ideas into functional
+            digital products. Currently, I am learning advanced frontend concepts and improving my skills by working on real-world projects that strengthen my understanding of modern UI design, performance optimization, and best development practices.
+            I continuously explore new tools and techniques to stay updated with evolving web standards. My goal is to create websites that are not only aesthetically pleasing but also efficient, user-friendly, and accessible to everyone, while maintaining
+            high professional quality.
+        </p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section bg-light">
+        <h2>Skills</h2>
+        <div class="skills-container">
+            <div class="skill-box">
+                <h3>Frontend</h3>
+                <p>HTML5, CSS3, Responsive Design</p>
+            </div>
+            <div class="skill-box">
+                <h3>Tools</h3>
+                <p>Git, GitHub, VS Code</p>
+            </div>
+            <div class="skill-box">
+                <h3>Concepts</h3>
+                <p>Web Accessibility, UI Design</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <h2>Projects</h2>
+        <div class="projects-container">
+            <div class="project-card">
+                <h3>Portfolio Website</h3>
+                <p>A personal portfolio to showcase skills and projects.</p>
+                <span>HTML, CSS</span>
+            </div>
+
+            <div class="project-card">
+                <h3>Student Registration Form</h3>
+                <p>A responsive form with validation styling.</p>
+                <span>HTML, CSS</span>
+            </div>
+
+            <div class="project-card">
+                <h3>Landing Page</h3>
+                <p>A modern landing page for a product.</p>
+                <span>HTML, CSS</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section bg-light">
+        <h2>Contact Me</h2>
+        <p>Email: nikethan@email.com</p>
+        <p>GitHub: github.com/nikethan</p>
+        <p>LinkedIn: linkedin.com/in/nikethan</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Nikethan. All rights reserved.</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        function showSection(sectionId) {
+            const sections = document.querySelectorAll('.section');
+
+            if (sectionId === 'home') {
+                // Show ALL sections on Home
+                sections.forEach(section => {
+                    section.style.display = 'block';
+                });
+            } else {
+                // Show ONLY the selected section
+                sections.forEach(section => {
+                    section.style.display = 'none';
+                });
+                document.getElementById(sectionId).style.display = 'block';
+            }
+        }
+
+        // Show Home (all sections) by default
+        showSection('home');
+    </script>
+
+</body>
+
+</html>
